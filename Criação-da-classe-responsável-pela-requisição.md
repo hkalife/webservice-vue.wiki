@@ -1,0 +1,1 @@
+Criação da classe responsável pela requisição
