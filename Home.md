@@ -1,1 +1,7 @@
-Welcome to the webservice-vue wiki!
+# Guia sobre a implementação do projeto
+
+1. Criação do projeto Vue.js
+2. Criação da classe Aeroporto
+3. Criação da classe responsável pela requisição
+4. Implementando métodos e layout
+5. Testando
